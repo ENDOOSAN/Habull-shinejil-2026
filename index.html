@@ -51,7 +51,7 @@ button{border:1px solid var(--gold);background:linear-gradient(135deg,#e8cf91,#c
 <script>
 // 1) Supabase project URL болон anon key-гээ энд оруулна.
 // ЭНД service_role key хэзээ ч бүү тавиарай.
-const SUPABASE_URL = "https://edwdoiluufdugqfhfpvzs.supabase.co";
+const SUPABASE_URL = "https://edwdoiluufduqfhfpvzs.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_ddRDzjwOZl6UxQRDxcv6Uw_sVBgT7BW";
 const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("PASTE_") && !SUPABASE_ANON_KEY.includes("PASTE_");
 const db = configured && window.supabase ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
