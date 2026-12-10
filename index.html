@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1230">
+<meta name="description" content="Хүнсний аюулгүй байдлын үндэсний лавлагаа лабораторийн 2026 оны шинэ жилийн баярын урилга.">
+<title>Шинэ жилийн урилга · 2026</title>
+<style>
+:root{--navy:#0b1230;--gold:#e8c878;--gold2:#f8e7b5;--cream:#fff8e9}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 5%,#263967,#111d42 42%,#080e25 85%);overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}.wrap{position:relative;z-index:2;min-height:100svh;display:grid;place-items:center;padding:38px 18px}.glow{position:fixed;width:520px;height:520px;border-radius:50%;background:#d9b65c12;filter:blur(60px);top:5%;left:50%;transform:translateX(-50%);pointer-events:none}
+main{width:min(100%,820px)}.card{position:relative;padding:clamp(28px,6vw,64px);text-align:center;border:1px solid #d9bd7b88;outline:1px solid #d9bd7b33;outline-offset:8px;background:linear-gradient(145deg,#17264eea,#0c1534f5 70%);box-shadow:0 30px 100px #0008;overflow:hidden}
+.card:before,.card:after{content:"✦";position:absolute;color:var(--gold);font-size:22px;opacity:.8}.card:before{top:17px;left:20px}.card:after{right:20px;bottom:17px}
+.topline,.footer,.detail small,.eyebrow{font:10px Arial,sans-serif;letter-spacing:.23em;color:var(--gold)}.topline{margin-bottom:24px}.tree{font-size:65px;line-height:1;margin:8px 0 20px;color:var(--gold2);text-shadow:0 0 24px #e8c87855}
+h1{font-size:clamp(34px,7vw,60px);font-weight:400;line-height:1.12;color:var(--gold2);margin:0}.year{font:600 16px Arial,sans-serif;letter-spacing:.45em;color:var(--gold);margin:16px 0 27px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:13px;color:var(--gold);margin:20px 0}.ornament:before,.ornament:after{content:"";height:1px;width:100px;background:linear-gradient(90deg,transparent,var(--gold))}.ornament:after{transform:rotate(180deg)}
+.intro{font-size:clamp(16px,2.8vw,20px);line-height:1.8;max-width:570px;margin:0 auto}.org{font-size:16px;line-height:1.7;color:var(--gold2);margin:22px auto 0;max-width:590px}.seal{width:76px;height:76px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:28px auto;color:var(--gold);font-size:30px;box-shadow:inset 0 0 0 5px #e8c87815}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:30px 0 26px}.detail{border-block:1px solid #d9bd7b66;padding:16px 8px}.detail small{display:block;margin-bottom:9px}.detail strong{font-size:17px;font-weight:400}.signature{font-size:17px;line-height:1.7;color:var(--gold2);margin:26px 0 0}.footer{margin-top:32px;color:#aeb8d0}
+button{border:1px solid var(--gold);background:linear-gradient(135deg,#e8cf91,#c59d53);color:#17203d;padding:13px 20px;font:700 11px Arial,sans-serif;letter-spacing:.12em;cursor:pointer;transition:.2s}button:hover{transform:translateY(-2px);box-shadow:0 8px 28px #e8c87840}button.secondary{background:transparent;color:var(--gold2)}button:disabled{opacity:.55;cursor:wait;transform:none}
+.section{margin-top:34px;padding-top:30px;border-top:1px solid #d9bd7b55;text-align:center}.section h2{font-size:clamp(25px,5vw,34px);font-weight:400;color:var(--gold2);margin:8px 0}.section p{font:13px/1.7 Arial,sans-serif;color:#d5d8e3}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:20px 0}.letter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:22px;text-align:left}
+.letter{min-height:150px;padding:18px;border:1px solid #d9bd7b77;background:linear-gradient(145deg,#1c2c50,#111a37);cursor:pointer;transition:.2s;position:relative}.letter:hover{transform:translateY(-3px);border-color:var(--gold)}.letter .stamp{color:var(--gold);font-size:22px}.letter p{font:14px/1.65 Georgia,serif;color:#fff8e9;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.letter small{font:10px Arial,sans-serif;color:#c7b98f;letter-spacing:.08em}
+.modal{position:fixed;inset:0;z-index:20;background:#05091beF;display:none;place-items:center;padding:18px}.modal.show{display:grid}.dialog{width:min(100%,520px);max-height:90svh;overflow:auto;padding:26px;border:1px solid #d9bd7b;background:#111d3d;box-shadow:0 25px 80px #000a}.dialog h3{font-size:27px;font-weight:400;color:var(--gold2);margin:0 0 18px}.dialog label{display:block;font:11px Arial,sans-serif;letter-spacing:.1em;color:var(--gold);margin:14px 0 7px}.dialog input,.dialog textarea{width:100%;padding:12px;background:#080f27;border:1px solid #66708c;color:#fff8e9;font:15px Arial,sans-serif;border-radius:0}.dialog textarea{min-height:130px;resize:vertical}.dialog .hint{font:11px/1.6 Arial,sans-serif;color:#b7bfd3}.dialog-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.status{min-height:22px;font:12px/1.5 Arial,sans-serif;color:var(--gold2);margin-top:12px}.opening{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at center,#1c2c55,#080e25 75%);transition:opacity .9s,visibility .9s}.opening.hide{opacity:0;visibility:hidden;pointer-events:none}.open-inner{text-align:center;max-width:440px}.mini{font:11px Arial,sans-serif;letter-spacing:.25em;color:var(--gold);margin-bottom:20px}.envelope{width:180px;height:120px;margin:0 auto 28px;position:relative;background:linear-gradient(145deg,#d9bd7b,#9b743b)}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49%,#f4dfaa 50%,transparent 51%),linear-gradient(-32deg,transparent 49%,#f4dfaa 50%,transparent 51%)}.envelope:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:35px;color:#fff2cc}.open-inner h2{font-size:32px;font-weight:400;color:var(--gold2);margin:0 0 12px}.open-inner p{font:14px/1.7 Arial,sans-serif;color:#d5d8e3;margin:0 0 25px}
+@media(max-width:560px){.wrap{padding:28px 18px}.card{padding:35px 22px}.details{grid-template-columns:1fr;gap:0}.detail{display:flex;justify-content:space-between;text-align:left;padding:13px 8px}.detail small{margin:0}.seal{margin:22px auto}.letter-grid{grid-template-columns:1fr 1fr}.letter{min-height:135px;padding:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas><div class="glow"></div>
+<div class="opening" id="opening"><div class="open-inner"><div class="mini">YOU ARE CORDIALLY INVITED</div><div class="envelope"></div><h2>Танд урилга ирлээ</h2><p>Шинэ жилийн баярын урилгыг нээж үзнэ үү.</p><button id="openBtn">УРЛАГА НЭЭХ ✦</button></div></div>
+<div class="wrap"><main>
+<article class="card">
+<div class="topline">ХҮНДЭТ ЗОЧИН ТАНАА</div><div class="tree">✧</div><h1>Шинэ жилийн<br>баярын урилга</h1><div class="year">2026 · 2027</div><div class="ornament">❄</div>
+<p class="intro">Улиран одож буй оноо амжилт бүтээлээр үдэж, угтан ирэх шинэ оноо итгэл найдвар, инээд хөөрөөр дүүрэн угтахаар</p>
+<p class="org"><strong>Хүнсний аюулгүй байдлын үндэсний лавлагаа лаборатори</strong>-ийн хамт олон Таныг шинэ жилийн баярын цэнгүүндээ хүрэлцэн ирэхийг хүндэтгэн урьж байна.</p>
+<div class="seal">✦</div>
+<div class="details"><div class="detail"><small>ОГНОО</small><strong>2026 оны 12 сарын 18</strong></div><div class="detail"><small>ЭХЛЭХ ЦАГ</small><strong>18:00 цаг</strong></div><div class="detail"><small>БАЙРШИЛ</small><strong>Удахгүй зарлана</strong></div></div>
+<div class="ornament">✧</div><p class="signature">Таныг хүрэлцэн ирэхийг тэсэн ядан хүлээж байна.<br><strong>Шинэ оны мэнд хүргэе!</strong></p><div class="footer">ХҮНДЭТГЭСЭН · ЗОХИОН БАЙГУУЛАГЧ ХАМТ ОЛОН</div>
+<section class="section"><div class="eyebrow">A LITTLE NOTE FROM THE HEART</div><h2>Сэтгэлийн үгс</h2><p>Хамт олондоо хэлэхийг хүссэн сайхан үг, талархал, ерөөлөө үлдээгээрэй.<br>Таны нэр бусад зочдод харагдахгүй.</p>
+<div class="actions"><button id="writeBtn">✉ СЭТГЭЛИЙН ҮГ БИЧИХ</button><button class="secondary" id="refreshBtn">ЗАХИДАЛ ШИНЭЧЛЭХ ↻</button></div>
+<div id="letterGrid" class="letter-grid"><p style="grid-column:1/-1;text-align:center">Захидлуудыг ачаалж байна…</p></div><div id="publicStatus" class="status" role="status"></div>
+</section>
+<section class="section"><div class="eyebrow">FOR ORGANIZERS</div><h2>Зохион байгуулагч</h2><p>Ирсэн захидлыг илгээгчийн нэртэй нь зөвхөн зохион байгуулагч эндээс харна.</p><button class="secondary" id="adminBtn">ЗОХИОН БАЙГУУЛАГЧИЙН НЭВТРЭХ</button>
+</section>
+</article></main></div>
+<div class="modal" id="writeModal"><div class="dialog"><h3>Сэтгэлийн үг үлдээх</h3><p class="hint">Таны нэр зөвхөн зохион байгуулагчид харагдана. Бусад зочид зөвхөн таны бичсэн үгийг уншина.</p><label for="author">Таны нэр</label><input id="author" maxlength="70" placeholder="Нэрээ бичнэ үү"><label for="message">Сэтгэлийн үг</label><textarea id="message" maxlength="700" placeholder="Хамт олондоо хэлэхийг хүссэн үгээ бичээрэй…"></textarea><div class="hint"><span id="count">0</span>/700 тэмдэгт</div><div class="dialog-actions"><button id="sendBtn">ЗАХИДАЛ ИЛГЭЭХ ✦</button><button class="secondary" data-close="writeModal">БОЛИХ</button></div><div class="status" id="writeStatus"></div></div></div>
+<div class="modal" id="readModal"><div class="dialog"><div class="eyebrow">A MESSAGE FOR EVERYONE</div><h3>Сэтгэлийн үг</h3><p id="readMessage" style="font-size:18px;line-height:1.8;white-space:pre-wrap"></p><div class="dialog-actions"><button class="secondary" data-close="readModal">ХААХ</button></div></div></div>
+<div class="modal" id="adminModal"><div class="dialog"><h3>Зохион байгуулагчийн хэсэг</h3><div id="adminLogin"><p class="hint">Supabase Auth-д бүртгэсэн зохион байгуулагчийн имэйл, нууц үгээр нэвтэрнэ.</p><label for="adminEmail">Имэйл</label><input id="adminEmail" type="email" autocomplete="username"><label for="adminPassword">Нууц үг</label><input id="adminPassword" type="password" autocomplete="current-password"><div class="dialog-actions"><button id="loginBtn">НЭВТРЭХ</button><button class="secondary" data-close="adminModal">ХААХ</button></div></div><div id="adminPanel" hidden><div class="hint">Зөвхөн админд харагдах илгээгчийн нэр болон захидлууд.</div><div id="adminLetters" class="letter-grid"></div><div class="dialog-actions"><button class="secondary" id="logoutBtn">ГАРАХ</button><button class="secondary" data-close="adminModal">ХААХ</button></div></div><div class="status" id="adminStatus"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// 1) Supabase project URL болон anon key-гээ энд оруулна.
+// ЭНД service_role key хэзээ ч бүү тавиарай.
+const SUPABASE_URL = "https://edwdoiluufdugqfhfpvzs.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_ddRDzjwOZl6UxQRDxcv6Uw_sVBgT7BW";
+const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("PASTE_") && !SUPABASE_ANON_KEY.includes("PASTE_");
+const db = configured && window.supabase ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
+const $=id=>document.getElementById(id);
+const show=(id)=>$(id).classList.add('show'),hide=(id)=>$(id).classList.remove('show');
+$('openBtn').onclick=()=>$('opening').classList.add('hide');
+$('writeBtn').onclick=()=>{show('writeModal');$('writeStatus').textContent='';};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>hide(b.dataset.close));
+$('message').addEventListener('input',()=>$('count').textContent=$('message').value.length);
+function configMessage(){return 'Захидлын санг идэвхжүүлэхийн тулд Supabase тохиргоог index.html файлд оруулна уу. SETUP зааврыг дагана уу.'}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function drawLetters(items){const grid=$('letterGrid');if(!items.length){grid.innerHTML='<p style="grid-column:1/-1;text-align:center">Одоогоор захидал алга. Эхний захидлыг та үлдээгээрэй. ✧</p>';return;}grid.innerHTML=items.map(x=>`<article class="letter" tabindex="0" role="button" data-id="${escapeHtml(x.id)}"><div class="stamp">✉</div><p>${escapeHtml(x.message)}</p><small>НУУЦ ЗАХИДАЛ · ${new Date(x.created_at).toLocaleDateString('mn-MN')}</small></article>`).join('');grid.querySelectorAll('.letter').forEach((el,i)=>{const open=()=>{$('readMessage').textContent=items[i].message;show('readModal')};el.onclick=open;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}};});}
+async function loadLetters(){if(!db){$('letterGrid').innerHTML='<p style="grid-column:1/-1;text-align:center">Захидлын сан холбогдоогүй байна. Supabase тохиргоог хийсний дараа захидлууд энд харагдана.</p>';return;}const {data,error}=await db.rpc('list_public_letters');if(error){$('publicStatus').textContent='Захидал ачааллахад алдаа гарлаа: '+error.message;return;}drawLetters(data||[]);}
+$('refreshBtn').onclick=loadLetters;
+$('sendBtn').onclick=async()=>{const name=$('author').value.trim(),message=$('message').value.trim();if(!name||!message){$('writeStatus').textContent='Нэр болон сэтгэлийн үгээ бөглөнө үү.';return;}if(message.length<3){$('writeStatus').textContent='Сэтгэлийн үг арай дэлгэрэнгүй байна уу?';return;}if(!db){$('writeStatus').textContent=configMessage();return;}$('sendBtn').disabled=true;$('writeStatus').textContent='Илгээж байна…';const {error}=await db.rpc('submit_letter',{p_author_name:name,p_message:message});$('sendBtn').disabled=false;if(error){$('writeStatus').textContent='Илгээж чадсангүй: '+error.message;return;}$('writeStatus').textContent='Таны сэтгэлийн үг гацуурт нэмэгдлээ. Баярлалаа! ✨';$('author').value='';$('message').value='';$('count').textContent='0';await loadLetters();setTimeout(()=>hide('writeModal'),1500);};
+$('adminBtn').onclick=()=>{show('adminModal');$('adminStatus').textContent='';};
+$('loginBtn').onclick=async()=>{if(!db){$('adminStatus').textContent=configMessage();return;}const {error}=await db.auth.signInWithPassword({email:$('adminEmail').value,password:$('adminPassword').value});if(error){$('adminStatus').textContent='Нэвтэрч чадсангүй: '+error.message;return;}await loadAdmin();};
+async function loadAdmin(){const {data,error}=await db.rpc('admin_list_letters');if(error){$('adminStatus').textContent='Админ эрх баталгаажаагүй эсвэл алдаа гарлаа: '+error.message;return;}$('adminLogin').hidden=true;$('adminPanel').hidden=false;const box=$('adminLetters');box.innerHTML=(data||[]).map(x=>`<article class="letter"><div class="stamp">✉</div><strong style="color:var(--gold2)">${escapeHtml(x.author_name)}</strong><p>${escapeHtml(x.message)}</p><small>${new Date(x.created_at).toLocaleString('mn-MN')}</small></article>`).join('')||'<p>Одоогоор захидал алга.</p>';}
+$('logoutBtn').onclick=async()=>{await db.auth.signOut();$('adminLogin').hidden=false;$('adminPanel').hidden=true;$('adminStatus').textContent='Системээс гарлаа.';};
+if(db){db.auth.getSession().then(({data})=>{if(data.session)loadAdmin();});}
+loadLetters();
+// Snowfall
+const canvas=$('snow'),ctx=canvas.getContext('2d');let w,h,flakes=[];
+function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';flakes=Array.from({length:Math.min(110,Math.floor(innerWidth/7))},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*2+.7)*devicePixelRatio,s:(Math.random()*.65+.25)*devicePixelRatio,d:Math.random()*1.2}));}
+function draw(){ctx.clearRect(0,0,w,h);ctx.fillStyle='rgba(255,248,225,.78)';for(const f of flakes){ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.s;f.x+=Math.sin(f.y*.003+f.d)*.35*devicePixelRatio;if(f.y>h+5){f.y=-5;f.x=Math.random()*w;}}requestAnimationFrame(draw);}addEventListener('resize',resize);resize();draw();
+</script>
+</body></html>
